@@ -1,0 +1,6 @@
+@define-color selected-text #7FB3D5; /* Highlight color */
+@define-color text #E8EEF2; /* Main text color */
+@define-color base #1A2530; /* Main background */
+@define-color border #8A8478; /* Inactive/disabled text */
+@define-color foreground #E8EEF2; /* Main text color */
+@define-color background #1A2530; /* Main background */
